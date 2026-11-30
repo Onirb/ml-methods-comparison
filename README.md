@@ -1,5 +1,11 @@
 # Classifier Behavior on Controlled Synthetic Data
 
+## Animated decision boundaries
+
+![Animated decision boundaries](docs/assets/ml-fronteiras-demo.gif)
+
+The repository's linear and RBF SVMs are fitted on the same synthetic points for each example. The colored regions show their learned decision regions for rings and XOR. These illustrative fits use the plotted samples. See the baseline results below for cross-validated metrics.
+
 ## Portfolio overview
 
 A controlled experimentation lab for explaining how classical classifiers behave when the geometry and data-generating process are known. The repository prioritizes reproducible evidence and methodological limits over leaderboard-style claims.
