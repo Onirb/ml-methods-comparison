@@ -27,10 +27,7 @@ flowchart LR
 
 **What it shows:** model performance depends on the structure of the problem, not a one-size-fits-all winner.
 
-
-A reproducible laboratory for studying how the inductive assumptions of
-classical classifiers interact with geometry, covariance, noise and class
-separability.
+## Context
 
 This project began as a master's-level Machine Learning assignment. The
 original notebook is preserved as legacy evidence; the current implementation
